@@ -1,0 +1,6 @@
+# Situación 
+
+Dada este aislamiento obligatorio se a venido presentando muchas situaciones de maltrato verbal entre las familias, incluso en algunos casos se a presentado maltrato físico, entre otros como : Violencia intrafamiliar,abuso sexual, Riñas o peleas.
+presentando en las familias mala convivencia, esto se viene viendo desde hace mucho tiempo pero este aislamiento a generado que estas situaciones se presenten mas frecuentemente.En un estudio resiente  hecho por  Medicina Legal en el país indicó que en el primer trimestre de este año 2020 se han denunciado una cantidad de casos de violencia de ( 15.440),aunque disminuyo un poco con la cantidad del año pasado 2019 esto no da ánimos ni mucho menos alientos de mejora.
+
+En la investigación realizada por el equipo se encontró que la violencia entre las parejas es la mayor fuente de agresiones en el país aumento en el trimestre de este año un 0.4% y se reportaron 36 casos más que el año anterior, también se encontró que en lo que va del año van 1.574 menores de edad que  han sido victimas de la violencia intrafamiliar y en los adultos se encontró que la cifra es de 493 un poco menos que el año anterior, para ser mas exactos 19 casos menos que el año anterior.   
